@@ -1,0 +1,1 @@
+window.RESEARCHMATE_API_BASE = "";
